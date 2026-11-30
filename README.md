@@ -26,7 +26,7 @@ Cloud Computing | Clark University | 2026
 
 ## 1. Project Overview
 
-ArchRecommender is a web application I designed and developed to help developers and small teams choose AWS cloud architectures based on their application requirements, budgets, and priorities.
+ArchRecommender is a web application I designed and developed to help developers and small teams choose AWS cloud architectures based on their application requirements, budgets, and user priorities.
 
 The application simplifies cloud architecture planning by allowing users to describe what they want to build, set a monthly budget, and compare three architecture options: Serverless (AWS Lambda), Containers (Amazon ECS with AWS Fargate), and EC2 (Amazon Elastic Compute Cloud).
 
@@ -34,7 +34,7 @@ The system evaluates each option based on cost, scalability, availability, manag
 
 I built the frontend using HTML, CSS, and JavaScript, and the backend using Python and FastAPI. I used Amazon Bedrock for requirement analysis and recommendation explanations. The application runs on AWS using Lambda, API Gateway, S3, and CloudFront, with infrastructure managed through Terraform.
 
-As the sole developer, I was responsible for requirements gathering, system design, development, cloud deployment, user testing, and product improvements.
+I was responsible for requirements gathering, system design, development, cloud deployment, user testing, and product improvements.
 
 The result is a working, publicly accessible application that demonstrates my ability to design, build, and deploy cloud-based solutions that address business needs while balancing cost and technical requirements.
 
@@ -182,7 +182,7 @@ Enter the following application requirements:
 
 - Application: Small e-commerce website
 - Monthly budget: $100
-- Expected users: 1,000
+- Expected users: 5,000
 - Traffic pattern: Variable
 - Management preference: Low
 
@@ -480,7 +480,7 @@ to validate market demand and adoption.
 - Does not automatically provision cloud infrastructure.
 - AI-generated explanations may require verification.
 - Has not been validated under enterprise-scale workloads.
-- User testing was limited to five participants.
+
 
 ### Future Roadmap
 
@@ -546,29 +546,17 @@ cost-effective cloud infrastructure.
 
 ### Personal Reflection
 
-Building ArchRecommender allowed me to apply what
-I learned during my master's program to a practical
-cloud computing problem.
+Building ArchRecommender gave me the opportunity to apply the knowledge and technical skills I gained during my master's program to a real-world cloud computing problem.
 
-One of my biggest lessons was that choosing a cloud
-architecture is not simply about selecting the
-cheapest option. It requires balancing cost,
-scalability, availability, management effort and
-business requirements.
+One of my biggest lessons was that choosing a cloud architecture is not simply about selecting the cheapest option. It requires balancing cost, scalability, availability, management effort and business requirements. I learned how different technical decisions can affect both the cost and performance of an application.
 
-I also learned how to combine AI with rule-based
-decision-making while keeping users in control
-of important technical decisions.
+This project also helped me gain practical experience with AWS services, Terraform, serverless computing and cloud deployment. I learned how to combine AI with rule-based decision-making while keeping users in control of important technical decisions.
 
-Through user testing, I discovered that building
-a functional application is not enough. Users must
-also understand the results and feel confident
-about their decisions.
+Through user testing, I discovered that building a functional application is not enough. Users must also understand the results and feel confident about their decisions. Their feedback helped me identify problems and improve the application.
 
-This project strengthened my technical skills,
-problem-solving abilities and understanding of
-cloud architecture. It also reinforced my interest
-in cloud engineering and platform engineering.
+Working on this project strengthened my ability to conduct research, solve technical problems and make independent design decisions. It also helped me understand the importance of considering business needs when designing cloud solutions.
+
+ArchRecommender has increased my confidence in building and deploying cloud applications. The experience reinforced my interest in cloud engineering and platform engineering and helped prepare me for my future career.
 
 ### Acknowledgments
 
@@ -590,70 +578,65 @@ which helped me improve ArchRecommender.
 
 ## 10. Sources
 
-### Market Research and Industry Analysis
+Amazon Web Services. (n.d.-a). *Amazon API Gateway*. https://aws.amazon.com/api-gateway/
 
-- Flexera. (2026, March 18).
-  [Flexera finds cloud value is rising while AI waste grows](https://www.flexera.com/about-us/press-center/flexera-finds-cloud-value-is-rising-while-ai-waste-grows).
+Amazon Web Services. (n.d.-b). *Amazon Aurora*. https://aws.amazon.com/rds/aurora/
 
-- Flexera. (2026).
-  [What 5 years of Flexera’s State of the Cloud data reveals](https://www.flexera.com/blog/cloud-cost-optimization/cloud-cost-management-trends/).
+Amazon Web Services. (n.d.-c). *Amazon Bedrock documentation*. https://docs.aws.amazon.com/bedrock/
 
-- Gartner. (2025, August 6).
-  [Gartner says worldwide IaaS public cloud services market grew 22.5% in 2024](https://www.gartner.com/en/newsroom/press-releases/2025-08-06-gartner-says-worldwide-iaas-public-cloud-services-market-grew-22-point-5-percent-in-2024).
+Amazon Web Services. (n.d.-d). *Amazon CloudFront*. https://aws.amazon.com/cloudfront/
 
-- U.S. Bureau of Labor Statistics. (2026).
-  [Computer network architects](https://www.bls.gov/ooh/computer-and-information-technology/computer-network-architects.html).
-  Occupational Outlook Handbook.
+Amazon Web Services. (n.d.-e). *Amazon EC2*. https://aws.amazon.com/ec2/
 
-### Competitor Research
+Amazon Web Services. (n.d.-f). *Amazon Elastic Container Service*. https://aws.amazon.com/ecs/
 
-- Amazon Web Services. (2024, April 30).
-  [Amazon Q Developer is now generally available](https://aws.amazon.com/about-aws/whats-new/2024/04/amazon-q-developer-generally-available/).
+Amazon Web Services. (n.d.-g). *Amazon Nova documentation*. https://docs.aws.amazon.com/nova/
 
-- Amazon Web Services. (n.d.).
-  [AWS Pricing Calculator](https://aws.amazon.com/aws-cost-management/aws-pricing-calculator/).
+Amazon Web Services. (n.d.-h). *Amazon RDS*. https://aws.amazon.com/rds/
 
-- [AWS Cost Explorer](https://aws.amazon.com/aws-cost-management/aws-cost-explorer/)
+Amazon Web Services. (n.d.-i). *Amazon S3*. https://aws.amazon.com/s3/
 
-### Cloud Architecture and Technical Documentation
+Amazon Web Services. (n.d.-j). *AWS Cost Explorer*. https://aws.amazon.com/aws-cost-management/aws-cost-explorer/
 
-- [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/)
-- [Amazon Bedrock Documentation](https://docs.aws.amazon.com/bedrock/)
-- [Amazon Nova Documentation](https://docs.aws.amazon.com/nova/)
-- [AWS Lambda](https://aws.amazon.com/lambda/)
-- [Amazon API Gateway](https://aws.amazon.com/api-gateway/)
-- [Amazon ECS](https://aws.amazon.com/ecs/)
-- [AWS Fargate](https://aws.amazon.com/fargate/)
-- [Amazon EC2](https://aws.amazon.com/ec2/)
-- [Amazon RDS](https://aws.amazon.com/rds/)
-- [Amazon Aurora](https://aws.amazon.com/rds/aurora/)
-- [Amazon S3](https://aws.amazon.com/s3/)
-- [Amazon CloudFront](https://aws.amazon.com/cloudfront/)
+Amazon Web Services. (n.d.-k). *AWS Fargate*. https://aws.amazon.com/fargate/
 
-### Software Development Resources
+Amazon Web Services. (n.d.-l). *AWS Lambda*. https://aws.amazon.com/lambda/
 
-- [Python Documentation](https://docs.python.org/3/)
-- [FastAPI Documentation](https://fastapi.tiangolo.com/)
-- [Boto3 Documentation](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html)
-- [MDN Web Documentation](https://developer.mozilla.org/)
-- [GitHub Documentation](https://docs.github.com/)
-- [Terraform Documentation](https://developer.hashicorp.com/terraform/docs)
-- [Mermaid Documentation](https://mermaid.js.org/)
+Amazon Web Services. (n.d.-m). *AWS Pricing Calculator*. https://aws.amazon.com/aws-cost-management/aws-pricing-calculator/
 
-### Usability Testing References
+Amazon Web Services. (n.d.-n). *AWS Well-Architected Framework*. https://aws.amazon.com/architecture/well-architected/
 
-- Brooke, J. (1996). SUS: A quick and dirty
-  usability scale. In Usability Evaluation in
-  Industry (pp. 189–194).
+Amazon Web Services. (n.d.-o). *Boto3 documentation*. https://boto3.amazonaws.com/v1/documentation/api/latest/index.html
 
-- MeasuringU.
-  [Single Ease Question (SEQ)](https://measuringu.com/seq10/).
+Amazon Web Services. (2024, April 30). *Amazon Q Developer is now generally available*. https://aws.amazon.com/about-aws/whats-new/2024/04/amazon-q-developer-generally-available/
+
+Brooke, J. (1996). SUS: A quick and dirty usability scale. In P. W. Jordan, B. Thomas, B. A. Weerdmeester, & I. L. McClelland (Eds.), *Usability evaluation in industry* (pp. 189–194). Taylor & Francis.
+
+FastAPI. (n.d.). *FastAPI documentation*. https://fastapi.tiangolo.com/
+
+Flexera. (2026a, March 18). *Flexera finds cloud value is rising while AI waste grows* [Press release]. https://www.flexera.com/about-us/press-center/flexera-finds-cloud-value-is-rising-while-ai-waste-grows
+
+Flexera. (2026b). *What 5 years of Flexera’s State of the Cloud data reveals*. https://www.flexera.com/blog/cloud-cost-optimization/cloud-cost-management-trends/
+
+Gartner. (2025, August 6). *Gartner says worldwide IaaS public cloud services market grew 22.5% in 2024* [Press release]. https://www.gartner.com/en/newsroom/press-releases/2025-08-06-gartner-says-worldwide-iaas-public-cloud-services-market-grew-22-point-5-percent-in-2024
+
+GitHub. (n.d.). *GitHub documentation*. https://docs.github.com/
+
+HashiCorp. (n.d.). *Terraform documentation*. https://developer.hashicorp.com/terraform/docs
+
+MeasuringU. (n.d.). *Single Ease Question (SEQ)*. https://measuringu.com/seq10/
+
+Mermaid. (n.d.). *Mermaid documentation*. https://mermaid.js.org/
+
+Mozilla. (n.d.). *MDN Web Docs*. https://developer.mozilla.org/
+
+Python Software Foundation. (n.d.). *Python documentation*. https://docs.python.org/3/
+
+U.S. Bureau of Labor Statistics. (2026). *Computer network architects*. Occupational Outlook Handbook. https://www.bls.gov/ooh/computer-and-information-technology/computer-network-architects.html
 
 ### Primary Research
 
-The following project research and evaluation activities were conducted
-during the development and evaluation of
-ArchRecommender:
+The following research and evaluation activities were conducted during the development and testing of ArchRecommender:
 
 - Market research and competitor analysis.
 - Pilot usability testing.
@@ -664,8 +647,7 @@ ArchRecommender:
 - Product value assessment.
 - Participant feedback and recommendations.
 
-Participant identities are excluded from this
-public portfolio to protect their privacy.
+Participant identities are excluded from this public portfolio to protect their privacy.
 
 ## 11. AI Use Disclosure
 
